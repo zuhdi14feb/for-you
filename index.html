@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ucapan Romantis</title>
+  <style>
+    body {
+      background: #fdf6f0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: "Segoe UI", sans-serif;
+      overflow: hidden;
+      position: relative;
+      margin: 0;
+    }
+    #pembuka {
+      text-align: center;
+      cursor: pointer;
+    }
+    #pembuka img {
+      max-width: 300px;
+      border-radius: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      cursor: pointer;
+    }
+    #teksPembuka {
+      margin-top: 15px;
+      font-size: 1.1rem;
+      color: #d6336c;
+    }
+    #halamanUtama {
+      display: none;
+      max-width: 500px;
+      background: #ffe4ec;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      text-align: center;
+      font-size: 1.3rem;
+      color: #d6336c;
+    }
+  </style>
+</head>
+<body>
+  <div id="pembuka">
+    <img src="foto.jpg" alt="Foto Pembuka">
+    <div id="teksPembuka">✨ Tekan pipinya, siapa tahu ada kejutan manis menantimu! ✨</div>
+  </div>
+
+  <div id="halamanUtama">
+    Ada cup mie yang siap menemani selera kamu, dan gelas buat tempat minum—semua ini tanda kecil rinduku padamu. 🍜🥛
+  </div>
+
+  <script>
+    const pembuka = document.getElementById("pembuka");
+    const halamanUtama = document.getElementById("halamanUtama");
+
+    pembuka.addEventListener("click", function() {
+      pembuka.style.display = "none";
+      halamanUtama.style.display = "block";
+    });
+  </script>
+</body>
+</html>
